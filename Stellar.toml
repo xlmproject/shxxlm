@@ -10,7 +10,7 @@ HOME_DOMAIN = "shxxlm.pages.dev"
 ORG_NAME = "SHX TOKEN"
 ORG_URL = "https://shxxlm.pages.dev/"
 ORG_DESCRIPTION = "SHX TOKEN is an issuer-specific digital asset profile on the public Stellar network. This site presents the asset identifier supplied by its publisher, live Stellar decentralized-exchange order-book data when available, and educational information about Stellar. Market availability, utility, adoption and future value are not guaranteed."
-ORG_LOGO = "https://shxxlm.pages.dev/assets/shx-mark.png"
+ORG_LOGO = "https://shxxlm.pages.dev/SHX.png"
 
 [[CURRENCIES]]
 code = "SHX"
@@ -19,4 +19,81 @@ name = "SHX TOKEN"
 display_decimals = 7
 desc = "SHX TOKEN is a Stellar-based digital asset identified by the issuer account listed in this file. Stellar is an open, public blockchain designed for payments and tokenized asset exchange, with a built-in decentralized exchange and Stellar Consensus Protocol. The SHX ticker can be used by more than one issuer, so this entry refers only to the exact issuer address above. The website retrieves indicative SHX/XLM order-book quotes for this asset when offers are available. No price, liquidity, utility, adoption or investment return is promised."
 conditions = "Digital asset markets are volatile. Verify the issuer address before establishing a trustline or trading. A displayed order-book quote is indicative and may change or disappear; it is not a guaranteed execution price. This asset profile does not imply affiliation with Stronghold or its separately issued SHx token."
-image = "https://shxxlm.pages.dev/assets/shx-mark.png"
+image = "https://shxxlm.pages.dev/SHX.png"
+
+
+[[CURRENCIES]]
+code = "AQUA"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = ""
+display_decimals = 7
+desc = "**AQUA TOKEN – Your Choice, Our Vision.**
+Join AQUA and be part of a forward-looking project built on strong support, long-term vision, and continuous development. Your journey toward tomorrow starts today!
+*Invest with vision. Grow with confidence.*"
+conditions = "Digital asset markets are volatile. Verify the issuer address before establishing a trustline or trading. A displayed order-book quote is indicative and may change or disappear; it is not a guaranteed execution price. This asset profile does not imply affiliation with Stronghold or its separately issued SHx token."
+image = "https://shxxlm.pages.dev/AQUA.png"
+
+
+[[CURRENCIES]]
+code = "EURC"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = "EURC"
+display_decimals = 7
+desc = "**EURC TOKEN – Stability Meets Opportunity.**
+Be part of a forward-looking digital currency project inspired by the strength of the Euro, built around innovation, trust, and a vision for the future of digital finance.
+Make my EURC description shorterAdd a motivating call to action"
+conditions = "Digital asset markets are volatile. Verify the issuer address before establishing a trustline or trading. A displayed order-book quote is indicative and may change or disappear; it is not a guaranteed execution price. This asset profile does not imply affiliation with Stronghold or its separately issued SHx token."
+image = "https://shxxlm.pages.dev/EURC.png"
+
+
+[[CURRENCIES]]
+code = "GYEN"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = "GYEN"
+display_decimals = 7
+desc = "**GYEN TOKEN – Connecting Tradition with the Future.**
+Join GYEN and be part of a forward-looking digital currency project inspired by the Japanese Yen, with a vision of innovation, stability, and growth in the digital economy."
+conditions = ""
+image = "https://shxxlm.pages.dev/GYEN.png.png"
+
+[[CURRENCIES]]
+code = "RIO"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = "RIO"
+display_decimals = 7
+desc = "RIO TOKEN – Building Tomorrow, Starting Today.**
+Join RIO, a forward-thinking digital project focused on innovation, strong community support, and future opportunities. Be part of the vision and the journey ahead!"
+conditions = ""
+image = "https://shxxlm.pages.dev/RIO.png"
+
+[[CURRENCIES]]
+code = "SCOP"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = "SCOP"
+display_decimals = 7
+desc = "SCOP TOKEN – Vision Beyond Today.**
+Join SCOP, a future-focused project built on strong support, innovation, and long-term vision. Be part of the journey toward new opportunities and growth!"
+conditions = ""
+image = "https://shxxlm.pages.dev/SCOP.png"
+
+[[CURRENCIES]]
+code = "USDC"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = "USDC"
+display_decimals = 7
+desc = "**USDC TOKEN – Digital Finance, Built for Tomorrow.**
+Discover the power of digital finance with USDC, combining dollar-based stability, innovation, and global accessibility for the future of payments."
+conditions = ""
+image = "https://shxxlm.pages.dev/USDC.png"
+
+[[CURRENCIES]]
+code = "VELO"
+issuer = "GBSQFHA3PDQPKG4QKJ2GMQIZASFVLQDO3YF3K7IG2CULIHMTMKZCLSTX"
+name = "VELO"
+display_decimals = 7
+desc = "**VELO TOKEN – Powering the Future of Digital Finance.**
+Join VELO, a forward-looking digital project focused on innovation, strong community support, and global financial opportunities. Be part of the future!"
+conditions = ""
+image = "https://shxxlm.pages.dev/VELO.png"
+
+
