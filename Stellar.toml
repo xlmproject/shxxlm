@@ -1,7 +1,3 @@
-# SHX TOKEN asset metadata
-# Domain: shxxlm.pages.dev
-# The issuer below is the exact issuer address supplied for this asset.
-# Asset codes are not unique on Stellar; always verify the issuer address.
 
 NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
 HOME_DOMAIN = "shxxlm.pages.dev"
